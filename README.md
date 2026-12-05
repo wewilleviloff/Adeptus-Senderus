@@ -28,7 +28,7 @@ A non-custodial EVM application for sending ETH or one ERC-20 token to many reci
 | [Security and operational model](docs/06-SECURITY-AND-OPERATIONS.md) | Threat model, admin powers, deployment and monitoring |
 | [Architecture decisions](docs/07-DECISIONS.md) | Explicit v1 decisions and deferred features |\n| [Agentic development workflow](docs/08-AGENTIC-DEVELOPMENT-WORKFLOW.md) | Agents, skills, hooks, phased commands and release gates |
 
-## AI development tooling\n\nWorkspace Copilot agents, Agent Skills, repository hooks, path-specific instructions and verification tests are stored under [\.github/](.github/). See [the development workflow](docs/08-AGENTIC-DEVELOPMENT-WORKFLOW.md) for setup and commands.\n\n## Key product rules
+## AI development tooling\n\nWorkspace Copilot agents, Agent Skills, repository hooks, path-specific instructions and verification tests are stored under [.github/](.github/). See [the development workflow](docs/08-AGENTIC-DEVELOPMENT-WORKFLOW.md) for setup and commands.\n\n## Key product rules
 
 1. The sender pays network gas and a small fixed service fee.
 2. The service fee is independent of the amount of ETH/tokens distributed.
