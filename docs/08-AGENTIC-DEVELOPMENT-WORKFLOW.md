@@ -528,7 +528,7 @@ cd contracts
 forge clean
 forge build --sizes
 forge test
-forge script script/DeployMultiSend.s.sol:DeployMultiSend --rpc-url <TESTNET_RPC_URL>
+forge script script/DeployMultiSend.s.sol:DeployMultiSend --rpc-url "$TESTNET_RPC_URL"
 ~~~
 
 The last command is a simulation/preflight only when run without `--broadcast`. Actual testnet broadcast requires explicit human review and a separately approved command.
