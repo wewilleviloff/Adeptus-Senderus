@@ -597,7 +597,7 @@ A mainnet release is not considered complete merely because the UI builds or uni
 1. Open the repository root in VS Code.
 2. Ensure the GitHub Copilot extension is enabled and select the Copilot harness/session target.
 3. Trust the workspace; repository hooks do not run in an untrusted folder.
-4. Open Chat: Open Customizations and verify the six workspace agents, eight skills and repository hooks are discovered.
+4. Open Chat: Open Customizations and verify the six workspace agents, fourteen skills (eight existing project skills plus six LEAN skills), and repository hooks are discovered. The always-on Lean Core policy is read from AGENTS.md; do not invoke it manually.
 5. Start a new chat after installing or changing skills/hooks.
 6. Select agents from the agent picker; invoke skills with slash commands.
 7. Run hook tests before relying on the safety guard.
