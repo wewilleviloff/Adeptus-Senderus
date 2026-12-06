@@ -9,6 +9,11 @@ Read the relevant source documents before editing code:
 - docs/06-SECURITY-AND-OPERATIONS.md
 - docs/07-DECISIONS.md
 - docs/08-AGENTIC-DEVELOPMENT-WORKFLOW.md
+- docs/09-LEAN-AGENT.md when changing agent behavior, skills, or hooks
+
+## Lean execution policy
+
+Follow the repository-root AGENTS.md throughout every task phase and for every delegated subagent. It is always-on guidance: do not ask the user to invoke LEAN-AGENT, do not load all Lean skills at startup, and do not create a plan for trivial work. Selectively load a Lean skill only when its description matches the task. Prefer existing solutions and the smallest complete diff; avoid repeated tool calls, unrelated refactors, speculative work, and unnecessary reporting. Verify in proportion to risk, preserve all security and acceptance checks, report evidence accurately, and stop when done.
 
 ## Product invariants
 - MultiSend v1 is EVM-only: Ethereum, Base, Arbitrum One, OP Mainnet.
